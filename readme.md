@@ -249,6 +249,7 @@ The New Technologies for Wholesale settlement Contact Group (NTW-CG) provides ex
 - [DORA](https://eur-lex.europa.eu/EN/legal-content/summary/digital-operational-resilience-for-the-financial-sector.html) - The Digital Operational Resilience Act (DORA) is an EU regulation aimed at strengthening the digital resilience of financial entities. It establishes a framework for managing Information and Communication Technology (ICT) risks, ensuring financial institutions can withstand, respond to, and recover from ICT disruptions.
 
 ### Regulation Research & Analysis
+- [Tokenisation Regulatory Frameworks by Jurisdiction 2027](https://cryptowisely.io/research/tokenisation-regulatory-frameworks-by-jurisdiction-2027/) - A comparative working paper on tokenised financial rights, settlement finality and institutional use. It distinguishes the record that legally transfers a right from the point at which an institution can use the proceeds, with examples from the EU DLT Pilot Regime and other jurisdictions.
 - [PwC Global Crypto Regulation Report 2025](https://legal.pwc.de/content/services/global-crypto-regulation-report/pwc-global-crypto-regulation-report-2025.pdf) - This report provides an overview of the global regulatory landscape, how the regulatory frameworks are developing across the world, and the impact on crypto and traditional financial services firms.
 
 ## Events (Where to Connect with the Community)
